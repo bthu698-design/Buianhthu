@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bùi Anh Thư | Giới thiệu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --blue-main: #4da3ff;
+            --blue-light: #eaf4ff;
+            --blue-dark: #1f6fd6;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #eaf4ff, #ffffff);
+            color: #333;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 12px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--blue-dark);
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: var(--blue-light);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 40px;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            animation: fadeUp 0.8s ease forwards;
+        }
+
+        h1, h2 {
+            color: var(--blue-dark);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .media-box {
+            border: 2px dashed #9cc9ff;
+            border-radius: 14px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .media-box img {
+            width: 100%;
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+
+        .media-box img:hover {
+            transform: scale(1.03);
+        }
+
+        .top-btn {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background: var(--blue-main);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .top-btn:hover {
+            background: var(--blue-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav id="top">
+    <ul>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#hobby">Sở thích</a></li>
+        <li><a href="#future">Định hướng</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+        <li><a href="#media">Hình ảnh</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h1>Bùi Anh Thư</h1>
+        <p class="subtitle">Một chút giới thiệu về mình</p>
+
+        <p><strong>Ngày sinh:</strong> 06/09/2008</p>
+        <p><strong>Nơi sống:</strong> Hạ Long – Quảng Ninh</p>
+        <p><strong>Trường / Lớp:</strong> THPT Hòn Gai – 12A4</p>
+
+        <a class="top-btn" href="#top">↑ Lên đầu trang</a>
+    </section>
+
+    <section id="hobby">
+        <h2>Sở thích</h2>
+        <ul>
+            <li>Ngủ</li>
+            <li>Chơi game</li>
+        </ul>
+
+        <a class="top-btn" href="#top">↑ Lên đầu trang</a>
+    </section>
+
+    <section id="future">
+        <h2>Định hướng tương lai</h2>
+        <p>
+            Trở thành bác sĩ có trách nhiệm cao,
+            có thể cứu sống nhiều mạng người
+            và mang lại giá trị tích cực cho xã hội.
+        </p>
+
+        <a class="top-btn" href="#top">↑ Lên đầu trang</a>
+    </section>
+
+    <section id="contact">
+        <h2>Facebook cá nhân</h2>
+        <p>
+            <a href="LINK_FACEBOOK_CỦA_BẠN" target="_blank">
+                👉 Nhấn vào đây để xem Facebook
+            </a>
+        </p>
+
+        <a class="top-btn" href="#top">↑ Lên đầu trang</a>
+    </section>
+
+    <section id="media">
+        <h2>Hình ảnh mình thấy đẹp</h2>
+
+        <div class="media-box">
+            <a href="https://ibb.co/WWD9bZwR" target="_blank">
+                <img src="https://i.ibb.co/bgHhSTZG/IMG-7117.jpg" alt="IMG-7117">
+            </a>
+        </div>
+
+        <a class="top-btn" href="#top">↑ Lên đầu trang</a>
+    </section>
+
+</div>
+
+<footer>
+    © 2025 | Bùi Anh Thư
+</footer>
+
+	</body>
+</html>
